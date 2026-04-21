@@ -49,11 +49,14 @@ class Song {
   }
 
   static String _normalizeComparableText(String value) {
-    return value
-        .trim()
-        .toLowerCase()
-        .replaceAll(RegExp(r'\s+'), ' ')
-        .replaceAll(RegExp(r'[.,;:!?]+$'), '');
+    final normalized = value.trim().toLowerCase().replaceAll(
+      RegExp(r'\s+'),
+      ' ',
+    );
+    return normalized
+        .replaceAll(RegExp(r'(?:\s*[.,;:!?-]*\s*\(\d+\s*x\))+\s*$'), '')
+        .replaceAll(RegExp(r'[.,;:!?]+$'), '')
+        .trim();
   }
 
   factory Song.fromJson(Map<String, dynamic> json) {

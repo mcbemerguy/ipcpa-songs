@@ -37,4 +37,34 @@ void main() {
 
     expect(song.searchPreviewSecondaryText, 'Cristo Jesus,');
   });
+
+  test(
+    'Song.searchPreviewSecondaryText ignores trailing repetition markers',
+    () {
+      const song = Song(
+        number: 149,
+        title: 'A melhor oração é o amar',
+        aliases: [],
+        lyrics: 'A melhor oração é o amar (2X)',
+        stanzas: ['A melhor oração é o amar (2X)'],
+      );
+
+      expect(song.searchPreviewSecondaryText, isNull);
+    },
+  );
+
+  test(
+    'Song.searchPreviewSecondaryText ignores punctuation before repetition markers',
+    () {
+      const song = Song(
+        number: 173,
+        title: 'Ele é realidade',
+        aliases: [],
+        lyrics: 'Ele é realidade, (2x)',
+        stanzas: ['Ele é realidade, (2x)'],
+      );
+
+      expect(song.searchPreviewSecondaryText, isNull);
+    },
+  );
 }
