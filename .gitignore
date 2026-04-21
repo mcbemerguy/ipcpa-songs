@@ -1,0 +1,48 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+
+# Android / Gradle
+.gradle/
+local.properties
+captures/
+*.ap_
+*.aab
+*.apk
+*.dex
+output.json
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.pi/
+
+# Private local content and asset workspace
+branding/source/
+private/
+generated/songs.private.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
+*.pyc
+*.swp
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# Code generation
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+scripts/start_android_emulator.sh

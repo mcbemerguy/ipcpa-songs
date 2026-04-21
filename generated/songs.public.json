@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "songs": [
+    {
+      "number": 1,
+      "title": "Cântico de demonstração",
+      "aliases": [
+        "Demo inicial",
+        "Exemplo público"
+      ],
+      "lyrics": "Este cântico existe apenas no repositório público.\nEle demonstra a leitura offline e a navegação por número.\n\nNenhum catálogo oficial é distribuído aqui.\nAs letras reais permanecem em um repositório privado.",
+      "stanzas": [
+        "Este cântico existe apenas no repositório público.\nEle demonstra a leitura offline e a navegação por número.",
+        "Nenhum catálogo oficial é distribuído aqui.\nAs letras reais permanecem em um repositório privado."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Busca no catálogo",
+      "aliases": [
+        "Pesquisa de exemplo"
+      ],
+      "lyrics": "Use a busca para localizar números, títulos e trechos.\nO app mantém a experiência simples durante a leitura.\n\nEste texto é fictício e serve somente como amostra.",
+      "stanzas": [
+        "Use a busca para localizar números, títulos e trechos.\nO app mantém a experiência simples durante a leitura.",
+        "Este texto é fictício e serve somente como amostra."
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Tema claro e escuro",
+      "aliases": [
+        "Preferências locais"
+      ],
+      "lyrics": "O leitor pode lembrar o último cântico aberto.\nTambém pode guardar o tema e o tamanho da fonte.\n\nTudo fica salvo apenas no próprio aparelho.",
+      "stanzas": [
+        "O leitor pode lembrar o último cântico aberto.\nTambém pode guardar o tema e o tamanho da fonte.",
+        "Tudo fica salvo apenas no próprio aparelho."
+      ]
+    }
+  ]
+}
